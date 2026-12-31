@@ -7,11 +7,22 @@ A Minecraft: Java Edition launcher for playing on CoinForge, with performance mo
 ## Install
 
 1. Download the launcher and put it somewhere permanent, such as your Desktop.
-2. Open it. Windows may say the publisher is unknown, because the launcher doesn't have a paid certificate. Only continue if you downloaded it from this page.
+2. Open it. If Windows shows a blue **Windows protected your PC** box, see [below](#windows-protected-your-pc).
 3. Press **Sign in and play** and sign in with the Microsoft account that owns Minecraft. You type your password on Microsoft's own page, never in the launcher.
 4. In Minecraft, open **Multiplayer** and pick **CoinForge**. The address is `play.coinforgesmp.net`.
 
 The first start downloads the game, which is about 700 MB. After that it starts much faster.
+
+## "Windows protected your PC"
+
+Windows shows this for new apps that don't have a paid certificate. It means Windows doesn't recognise the launcher yet, not that it found a virus.
+
+If you downloaded the launcher from this page:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
+Don't do this for a copy that someone sent you or that came from another site. Download it here instead. If your antivirus names an actual virus, don't run the file, and tell us on [Discord](https://discord.gg/qWu2yM2hw7).
 
 ## What it does
 
